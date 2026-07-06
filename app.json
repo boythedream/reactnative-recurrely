@@ -1,11 +1,11 @@
 {
   "expo": {
-    "name": "reactnativeapp",
-    "slug": "reactnativeapp",
+    "name": "recurrely",
+    "slug": "recurrely",
     "version": "1.0.0",
     "orientation": "portrait",
     "icon": "./assets/images/icon.png",
-    "scheme": "reactnativeapp",
+    "scheme": "recurrely",
     "userInterfaceStyle": "automatic",
     "newArchEnabled": true,
     "ios": {
@@ -37,6 +37,20 @@
           "dark": {
             "backgroundColor": "#000000"
           }
+        }
+      ],
+      [
+        "expo-font",
+        {
+          "fonts": [
+            "assets/fonts/PlusJakartaSans-Bold.ttf",
+            "assets/fonts/PlusJakartaSans-ExtraBold.ttf",
+            "assets/fonts/PlusJakartaSans-ExtraLight.ttf",
+            "assets/fonts/PlusJakartaSans-Light.ttf",
+            "assets/fonts/PlusJakartaSans-Medium.ttf",
+            "assets/fonts/PlusJakartaSans-Regular.ttf",
+            "assets/fonts/PlusJakartaSans-SemiBold.ttf"
+          ]
         }
       ]
     ],
